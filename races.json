@@ -1,0 +1,199 @@
+{
+  "format": 1,
+  "updated": "2026-12-27",
+  "races": {
+    "tdu": {
+      "name": {"ary":"تور داون أندر","ar":"تور داون أندر","fr":"Tour Down Under","en":"Tour Down Under"},
+      "place": {"ary":"أستراليا","ar":"أستراليا","fr":"Australie","en":"Australia"},
+      "about": {"ary":"أول سباق كبير فالعام، والصيف عندهم فيناير.","ar":"أول سباق كبير في السنة، في عز الصيف الأسترالي.","fr":"La première grande course de l’année, en plein été australien.","en":"The first big race of the year, in the middle of the Australian summer."}
+    },
+    "uae": {
+      "name": {"ary":"طواف الإمارات","ar":"طواف الإمارات","fr":"UAE Tour","en":"UAE Tour"},
+      "place": {"ary":"الإمارات","ar":"الإمارات","fr":"Émirats arabes unis","en":"United Arab Emirates"},
+      "about": {"ary":"أكبر سباق فالعالم العربي: الصحرا، الريح وطلعات صعاب.","ar":"أكبر سباق في العالم العربي: صحراء وريح وصعود صعب.","fr":"La plus grande course du monde arabe : désert, vent et montées raides.","en":"The biggest race in the Arab world: desert, wind and steep climbs."}
+    },
+    "strade": {
+      "name": {"ary":"سترادي بيانكي","ar":"سترادي بيانكي","fr":"Strade Bianche","en":"Strade Bianche"},
+      "place": {"ary":"إيطاليا","ar":"إيطاليا","fr":"Italie","en":"Italy"},
+      "about": {"ary":"طرقان ديال التراب البيض فتوسكانا.","ar":"طرق ترابية بيضاء في توسكانا.","fr":"Des chemins de terre blanche en Toscane.","en":"White dirt roads in Tuscany."}
+    },
+    "msr": {
+      "name": {"ary":"ميلانو - سان ريمو","ar":"ميلانو - سان ريمو","fr":"Milan-San Remo","en":"Milan-San Remo"},
+      "place": {"ary":"إيطاليا","ar":"إيطاليا","fr":"Italie","en":"Italy"},
+      "about": {"ary":"أطول سباق ديال نهار واحد، قريب لـ300 كلم.","ar":"أطول سباق ليوم واحد، نحو 300 كلم.","fr":"La plus longue course d’un jour, près de 300 km.","en":"The longest one-day race, close to 300 km."}
+    },
+    "rvv": {
+      "name": {"ary":"طواف فلاندرز","ar":"طواف فلاندرز","fr":"Tour des Flandres","en":"Tour of Flanders"},
+      "place": {"ary":"بلجيكا","ar":"بلجيكا","fr":"Belgique","en":"Belgium"},
+      "about": {"ary":"طلعات قصار وقاصحين فوق الحجر.","ar":"صعودات قصيرة وقاسية فوق الحجارة.","fr":"Des montées courtes et dures, sur les pavés.","en":"Short, hard climbs over cobbles."}
+    },
+    "roubaix": {
+      "name": {"ary":"باريس - روبي","ar":"باريس - روبيه","fr":"Paris-Roubaix","en":"Paris-Roubaix"},
+      "place": {"ary":"فرنسا","ar":"فرنسا","fr":"France","en":"France"},
+      "about": {"ary":"مسمّياه «جحيم الشمال» على ود الطريق ديال الحجر.","ar":"يُلقّب بـ«جحيم الشمال» بسبب طرقه الحجرية.","fr":"On l’appelle « l’enfer du Nord » à cause de ses pavés.","en":"Known as the “Hell of the North” because of its cobbled roads."}
+    },
+    "lbl": {
+      "name": {"ary":"لييج - باستون - لييج","ar":"لييج - باستون - لييج","fr":"Liège-Bastogne-Liège","en":"Liège-Bastogne-Liège"},
+      "place": {"ary":"بلجيكا","ar":"بلجيكا","fr":"Belgique","en":"Belgium"},
+      "about": {"ary":"أقدم سباق كبير، وكلو طلعات.","ar":"أقدم السباقات الكبرى، ومليء بالصعود.","fr":"La plus ancienne des grandes classiques, pleine de montées.","en":"The oldest of the big one-day races, full of climbs."}
+    },
+    "giro": {
+      "name": {"ary":"جيرو ديطاليا","ar":"طواف إيطاليا","fr":"Giro d’Italia","en":"Giro d’Italia"},
+      "place": {"ary":"إيطاليا","ar":"إيطاليا","fr":"Italie","en":"Italy"},
+      "about": {"ary":"3 سيمانات فإيطاليا. اللول كيلبس القميص الوردي.","ar":"3 أسابيع في إيطاليا. المتصدر يرتدي القميص الوردي.","fr":"3 semaines en Italie. Le leader porte le maillot rose.","en":"3 weeks in Italy. The leader wears the pink jersey."}
+    },
+    "tour": {
+      "name": {"ary":"تور دو فرانس","ar":"طواف فرنسا","fr":"Tour de France","en":"Tour de France"},
+      "place": {"ary":"فرنسا","ar":"فرنسا","fr":"France","en":"France"},
+      "about": {"ary":"أكبر سباق فالعالم. 3 سيمانات، واللول كيلبس القميص الصفر.","ar":"أكبر سباق في العالم. 3 أسابيع، والمتصدر يرتدي القميص الأصفر.","fr":"La plus grande course du monde. 3 semaines, et le leader porte le maillot jaune.","en":"The biggest race in the world. 3 weeks, and the leader wears the yellow jersey."}
+    },
+    "femmes": {
+      "name": {"ary":"تور دو فرانس للعيالات","ar":"طواف فرنسا للسيدات","fr":"Tour de France Femmes","en":"Tour de France Femmes"},
+      "place": {"ary":"فرنسا","ar":"فرنسا","fr":"France","en":"France"},
+      "about": {"ary":"أكبر سباق ديال العيالات، 9 يام.","ar":"أكبر سباق للسيدات، على مدى 9 أيام.","fr":"La plus grande course féminine, sur 9 jours.","en":"The biggest women’s race, over 9 days."}
+    },
+    "wcm": {
+      "name": {"ary":"بطولة العالم، رجال","ar":"بطولة العالم، رجال","fr":"Championnat du monde H","en":"World Championship, men"},
+      "place": {"ary":"سباق الطريق","ar":"سباق الطريق","fr":"Course en ligne","en":"Road race"},
+      "about": {"ary":"كل واحد كيركب مع بلادو. الرابح كيلبس قميص قوس قزح عام كامل.","ar":"يركب كل دراج مع منتخب بلده. الفائز يرتدي قميص قوس قزح سنة كاملة.","fr":"Chacun roule pour son pays. Le vainqueur porte le maillot arc-en-ciel pendant un an.","en":"Everyone rides for their country. The winner wears the rainbow jersey for a year."}
+    },
+    "vuelta": {
+      "name": {"ary":"لا فويلتا","ar":"طواف إسبانيا","fr":"La Vuelta","en":"La Vuelta"},
+      "place": {"ary":"إسبانيا","ar":"إسبانيا","fr":"Espagne","en":"Spain"},
+      "about": {"ary":"3 سيمانات فإسبانيا. اللول كيلبس القميص الحمر.","ar":"3 أسابيع في إسبانيا. المتصدر يرتدي القميص الأحمر.","fr":"3 semaines en Espagne. Le leader porte le maillot rouge.","en":"3 weeks in Spain. The leader wears the red jersey."}
+    },
+    "wcw": {
+      "name": {"ary":"بطولة العالم، عيالات","ar":"بطولة العالم، سيدات","fr":"Championnat du monde F","en":"World Championship, women"},
+      "place": {"ary":"سباق الطريق","ar":"سباق الطريق","fr":"Course en ligne","en":"Road race"},
+      "about": {"ary":"كل وحدة كتركب مع بلادها. الرابحة كتلبس قميص قوس قزح عام كامل.","ar":"تركب كل دراجة مع منتخب بلدها. الفائزة ترتدي قميص قوس قزح سنة كاملة.","fr":"Chacune roule pour son pays. La gagnante porte le maillot arc-en-ciel pendant un an.","en":"Everyone rides for their country. The winner wears the rainbow jersey for a year."}
+    },
+    "lomb": {
+      "name": {"ary":"طواف لومبارديا","ar":"طواف لومبارديا","fr":"Tour de Lombardie","en":"Il Lombardia"},
+      "place": {"ary":"إيطاليا","ar":"إيطاليا","fr":"Italie","en":"Italy"},
+      "about": {"ary":"آخر سباق كبير فالعام، فجبال إيطاليا.","ar":"آخر سباق كبير في السنة، في جبال إيطاليا.","fr":"La dernière grande course de l’année, dans les montagnes italiennes.","en":"The last big race of the year, in the Italian mountains."}
+    }
+  },
+  "upcoming": [
+    {"race":"tdu","start":"2027-01-19","end":"2027-01-24"},
+    {"race":"uae","start":"2027-02-15","end":"2027-02-21"},
+    {"race":"strade","start":"2027-03-06","end":"2027-03-06"},
+    {"race":"msr","start":"2027-03-20","end":"2027-03-20"},
+    {"race":"rvv","start":"2027-04-04","end":"2027-04-04"},
+    {"race":"roubaix","start":"2027-04-11","end":"2027-04-11"},
+    {"race":"lbl","start":"2027-04-25","end":"2027-04-25"},
+    {"race":"giro","start":"2027-05-08","end":"2027-05-30"},
+    {"race":"tour","start":"2027-07-02","end":"2027-07-25"},
+    {"race":"femmes","start":"2027-07-30","end":"2027-08-07"},
+    {"race":"wcm","start":"2027-08-29","end":"2027-08-29"},
+    {"race":"vuelta","start":"2027-09-04","end":"2027-09-26"},
+    {"race":"wcw","start":"2027-09-05","end":"2027-09-05"},
+    {"race":"lomb","start":"2027-10-09","end":"2027-10-09"}
+  ],
+  "results": [
+    {
+      "race": "lomb", "date": "2026-10-10", "time": "5:49:28",
+      "top": [
+        {"name":"Paul Seixas"},
+        {"name":"Enric Mas","gap":"0:48"},
+        {"name":"Giulio Ciccone","gap":"1:05"},
+        {"name":"Remco Evenepoel","gap":"1:20"},
+        {"name":"Brandon McNulty","gap":"1:20"},
+        {"name":"Tom Pidcock","gap":"1:20"},
+        {"name":"Pello Bilbao","gap":"1:20"},
+        {"name":"Christian Scaroni","gap":"1:20"},
+        {"name":"Filippo Zana","gap":"1:20"},
+        {"name":"Mathys Rondel","gap":"1:20"}
+      ]
+    },
+    {
+      "race": "wcm", "date": "2026-09-27", "time": "6:17:04",
+      "top": [
+        {"name":"Brandon McNulty"},
+        {"name":"Michael Matthews","gap":"0:13"},
+        {"name":"Mathieu van der Poel","gap":"0:13"},
+        {"name":"Quinn Simmons","gap":"0:13"},
+        {"name":"Isaac del Toro","gap":"0:14"},
+        {"name":"Mads Pedersen","gap":"0:14"},
+        {"name":"Tom Pidcock","gap":"0:14"},
+        {"name":"Matteo Jorgenson","gap":"0:14"},
+        {"name":"Giulio Ciccone","gap":"0:14"},
+        {"name":"Ben Healy","gap":"0:14"}
+      ]
+    },
+    {
+      "race": "vuelta", "date": "2026-09-13", "time": "73:52:55",
+      "top": [
+        {"name":"Enric Mas"},
+        {"name":"Primož Roglič","gap":"2:15"},
+        {"name":"Felix Gall","gap":"2:44"},
+        {"name":"Richard Carapaz","gap":"6:54"},
+        {"name":"Sepp Kuss","gap":"8:45"},
+        {"name":"Oscar Onley","gap":"9:28"},
+        {"name":"Jakob Omrzel","gap":"10:38"},
+        {"name":"Clément Berthet","gap":"11:41"},
+        {"name":"Cristián Rodríguez","gap":"11:59"},
+        {"name":"Harold Tejada","gap":"12:51"}
+      ]
+    },
+    {
+      "race": "femmes", "date": "2026-08-09", "time": "30:54:51",
+      "top": [
+        {"name":"Demi Vollering"},
+        {"name":"Kasia Niewiadoma","gap":"1:18"},
+        {"name":"Elisa Longo Borghini","gap":"4:29"},
+        {"name":"Antonia Niedermaier","gap":"5:10"},
+        {"name":"Paula Blasi","gap":"6:13"},
+        {"name":"Cédrine Kerbaol","gap":"6:41"},
+        {"name":"Dominika Włodarczyk","gap":"7:53"},
+        {"name":"Isabella Holmgren","gap":"9:12"},
+        {"name":"Kim Le Court","gap":"14:04"},
+        {"name":"Niamh Fisher-Black","gap":"15:14"}
+      ]
+    },
+    {
+      "race": "tour", "date": "2026-07-26", "time": "73:56:26",
+      "top": [
+        {"name":"Tadej Pogačar"},
+        {"name":"Remco Evenepoel","gap":"6:26"},
+        {"name":"Isaac del Toro","gap":"9:42"},
+        {"name":"Paul Seixas","gap":"11:56"},
+        {"name":"Lenny Martinez","gap":"13:02"},
+        {"name":"Mattias Skjelmose","gap":"14:59"},
+        {"name":"Juan Ayuso","gap":"17:48"},
+        {"name":"Richard Carapaz","gap":"20:00"},
+        {"name":"Tom Pidcock","gap":"29:28"},
+        {"name":"Jordan Jegat","gap":"33:21"}
+      ]
+    },
+    {
+      "race": "giro", "date": "2026-05-31", "time": "83:22:51",
+      "top": [
+        {"name":"Jonas Vingegaard"},
+        {"name":"Felix Gall","gap":"5:22"},
+        {"name":"Jai Hindley","gap":"6:25"},
+        {"name":"Thymen Arensman","gap":"7:02"},
+        {"name":"Derek Gee","gap":"7:56"},
+        {"name":"Afonso Eulálio","gap":"9:39"},
+        {"name":"Michael Storer","gap":"10:13"},
+        {"name":"Davide Piganzoli","gap":"10:52"},
+        {"name":"Damiano Caruso","gap":"11:24"},
+        {"name":"Egan Bernal","gap":"12:54"}
+      ]
+    },
+    {
+      "race": "roubaix", "date": "2026-04-12", "time": "5:16:52",
+      "top": [
+        {"name":"Wout van Aert"},
+        {"name":"Tadej Pogačar"},
+        {"name":"Jasper Stuyven","gap":"0:13"},
+        {"name":"Mathieu van der Poel","gap":"0:15"},
+        {"name":"Christophe Laporte","gap":"0:15"},
+        {"name":"Tim van Dijke","gap":"0:15"},
+        {"name":"Mads Pedersen","gap":"0:15"},
+        {"name":"Stefan Bissegger","gap":"0:20"},
+        {"name":"Nils Politt","gap":"2:36"},
+        {"name":"Mike Teunissen","gap":"2:36"}
+      ]
+    }
+  ]
+}
